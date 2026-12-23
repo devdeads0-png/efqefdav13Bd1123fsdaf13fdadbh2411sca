@@ -1,5 +1,10 @@
 {
-  "version": 8,
-  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v8/DeaduniebiHub.exe",
-  "sha256": "A3C67DA529DCE51E7A1598AB8FB098ED1A448FEE3BB5A191AA2C0E9D6E1159CB"
+  "version": 9,
+  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v9/DeaduniebiHub.exe",
+  "sha256": "F79AB9072E521C273B3607E5BABB7A9B4D58E0A8C982734F4EA8490B7A855212",
+  "changelog": [
+    "New Driver",
+    "Fixed Better Player ESP images",
+    "Fixed EAC error"
+  ]
 }
