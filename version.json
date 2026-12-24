@@ -1,10 +1,10 @@
 {
-  "version": 11,
-  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v11/DeaduniebiHub.exe",
-  "sha256": "91A8948E31786328E9060791BBFCE5B38DFAD33F32B484CA0E5ABA858E5083E4",
+  "version": 12,
+  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v12/DeaduniebiHub.exe",
+  "sha256": "D53BDC88096B299F9DCF9ABC724286BCF09BD2815B0623B807455A66A7E76E53",
   "changelog": [
-    "FOV stays while aiming",
-    "Game graphics stay untouched",
+    "Fixed FOV while aiming",
+    "Works on the new game update",
     "Better Player ESP shows weapon images"
   ]
 }
