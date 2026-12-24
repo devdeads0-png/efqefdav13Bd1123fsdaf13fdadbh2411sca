@@ -1,9 +1,10 @@
 {
-  "version": 14,
-  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v14/DeaduniebiHub.exe",
-  "sha256": "A4950AD371F0E16EF2CB13C5A38AE8DA75B79CE3161C3A3D0F7546CBE8B3B0C7",
+  "version": 15,
+  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v15/DeaduniebiHub.exe",
+  "sha256": "EF51C7F25692F4DF72C9CC03A3B5CD3484E78CEEE77539C9AABD9F6700BCD3D5",
   "changelog": [
     "Works on the new game update",
+    "Better Player ESP restored (in-game body chams, smooth arms)",
     "FOV fix for walking, sprinting, cars and aiming",
     "Texture and UI outline flicker fix",
     "Skin changer stability fix"
