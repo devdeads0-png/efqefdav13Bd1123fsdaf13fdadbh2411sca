@@ -1,8 +1,11 @@
 {
-  "version": 13,
-  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v13/DeaduniebiHub.exe",
-  "sha256": "6F56765C6144B994A675ACABC3147E8467519384FAC0093061DDA6999C9B94AA",
+  "version": 14,
+  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v14/DeaduniebiHub.exe",
+  "sha256": "A4950AD371F0E16EF2CB13C5A38AE8DA75B79CE3161C3A3D0F7546CBE8B3B0C7",
   "changelog": [
-    "Works on the new game update"
+    "Works on the new game update",
+    "FOV fix for walking, sprinting, cars and aiming",
+    "Texture and UI outline flicker fix",
+    "Skin changer stability fix"
   ]
 }
