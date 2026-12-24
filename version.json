@@ -1,10 +1,10 @@
 {
-  "version": 10,
-  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v10/DeaduniebiHub.exe",
-  "sha256": "CAF622878BFF9A4DA5FBFF8BACD58E63C00DEF2CEB2ABF33CF8D5EEEF6115DE4",
+  "version": 11,
+  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v11/DeaduniebiHub.exe",
+  "sha256": "91A8948E31786328E9060791BBFCE5B38DFAD33F32B484CA0E5ABA858E5083E4",
   "changelog": [
-    "Money text cleaned up",
-    "House money shows 1 total",
-    "FOV stays while aiming"
+    "FOV stays while aiming",
+    "Game graphics stay untouched",
+    "Better Player ESP shows weapon images"
   ]
 }
