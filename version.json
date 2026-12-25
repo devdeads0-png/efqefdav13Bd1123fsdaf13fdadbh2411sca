@@ -1,13 +1,15 @@
 {
-  "version": 23,
-  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v23/DeaduniebiHub.exe",
-  "sha256": "1C695DE4E1C6362C851BDCBBA0CB1C8DEFBF05A428094D1173D9243ED3E91BAF",
+  "version": 25,
+  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v25/DeaduniebiHub.exe",
+  "sha256": "8ACAE26A8800CA6099C9D3AB2B1122B289D185025CEB44D9CAB4CABF17355A34",
   "changelog": [
     "Works on the December 25 2026 ROB RUN update",
-    "FOV changer now holds the requested FOV while sprinting and in vehicles",
-    "CameraAnimationUpdater, SprintCameraShakeUpdater, CarLandingCameraShakeUpdater and car FOV targets mapped from the Dec 25 layout",
-    "Deep managed-graph scan finds camera updaters that the active-updater walk missed",
-    "Aim rotation write moved to the Dec 25 PlayerRotationInputModel layout (yaw +0x10, pitch +0x24, radians)",
-    "Safe loot, roles, ESP, skeleton, radar and skin changer retained"
+    "Aimbot fix: Civilians / hub players are targeted by default again (old configs migrated once)",
+    "Aimbot fix: stale aimDirect=0 configs can no longer disable rotation writes",
+    "Aimbot fix: collision-bounds targets without a bound rig stay aimable",
+    "Aimbot fix: unknown life/knockout state no longer filters targets out",
+    "Aimbot fix: direct rotation failure falls back to the mouse/memory servo",
+    "ESP lag fix retained (collector back to fast/smooth updates)",
+    "FOV changer holds requested FOV idle, sprinting and in vehicles"
   ]
 }
