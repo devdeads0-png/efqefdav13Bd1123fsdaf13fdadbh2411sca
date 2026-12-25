@@ -1,10 +1,11 @@
 {
-  "version": 19,
-  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v19/DeaduniebiHub.exe",
-  "sha256": "573DF58D3B426F3C470609F1F1BC469046CF8284FD7F30270B66B240DD4A8807",
+  "version": 20,
+  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v20/DeaduniebiHub.exe",
+  "sha256": "6E4DA1790729809B03FE391894D0E92D2AC592A0C173152FC2032FD522D6F6A1",
   "changelog": [
     "Works on the new game update",
-    "ESP, skeleton, radar, map ESP and aimbot load again (fixed inherited-field lookup on UnityEngine.Transform)",
+    "Safe loot shows container inventory items again (new InventorySlotsModel dictionary layout + item wrappers)",
+    "ESP, skeleton, radar, map ESP and aimbot load again",
     "Player roles restored: Civilian / Cop / Robber instead of Unknown",
     "Collector stays fast; updater binds from the active list and startup type-slot repair no longer scans while the game initializes",
     "Map grid responsive, full-map ESP, weapon icons stable, ESP flicker fixed",
