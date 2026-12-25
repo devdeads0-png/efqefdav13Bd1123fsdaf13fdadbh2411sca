@@ -1,13 +1,14 @@
 {
-  "version": 16,
-  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v16/DeaduniebiHub.exe",
-  "sha256": "B6E334E1C174235FFED09367992CBA071067C3C3D5105AAA94A4CEC2AB4FE7B2",
+  "version": 17,
+  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v17/DeaduniebiHub.exe",
+  "sha256": "61C104F7F3E94DDD188C2B96ED20088358540DB687CD9FA912981C0E9E9EF6B9",
   "changelog": [
     "Works on the new game update",
-    "Map grid responsive, radar fixed, full-map ESP added",
+    "ESP now binds immediately (updater found from the active list, no more minute-long heap scan)",
+    "Collector no longer stalls 0.5-3 s per snapshot: field-lookup misses are cached and polls throttled",
+    "Startup type-slot repair waits for class init instead of scanning GameAssembly for a minute",
+    "Map grid responsive, radar fixed, full-map ESP",
     "Weapon icons no longer bob, ESP flicker fixed",
-    "Better Player ESP restored (in-game body chams, smooth arms)",
-    "FOV fix for walking, sprinting, cars and aiming",
-    "Skin changer stability fix"
+    "FOV and skin changer stability fixes"
   ]
 }
