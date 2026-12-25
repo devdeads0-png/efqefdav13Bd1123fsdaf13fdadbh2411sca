@@ -1,12 +1,13 @@
 {
-  "version": 15,
-  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v15/DeaduniebiHub.exe",
-  "sha256": "EF51C7F25692F4DF72C9CC03A3B5CD3484E78CEEE77539C9AABD9F6700BCD3D5",
+  "version": 16,
+  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v16/DeaduniebiHub.exe",
+  "sha256": "B6E334E1C174235FFED09367992CBA071067C3C3D5105AAA94A4CEC2AB4FE7B2",
   "changelog": [
     "Works on the new game update",
+    "Map grid responsive, radar fixed, full-map ESP added",
+    "Weapon icons no longer bob, ESP flicker fixed",
     "Better Player ESP restored (in-game body chams, smooth arms)",
     "FOV fix for walking, sprinting, cars and aiming",
-    "Texture and UI outline flicker fix",
     "Skin changer stability fix"
   ]
 }
