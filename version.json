@@ -1,14 +1,13 @@
 {
-  "version": 17,
-  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v17/DeaduniebiHub.exe",
-  "sha256": "61C104F7F3E94DDD188C2B96ED20088358540DB687CD9FA912981C0E9E9EF6B9",
+  "version": 19,
+  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v19/DeaduniebiHub.exe",
+  "sha256": "573DF58D3B426F3C470609F1F1BC469046CF8284FD7F30270B66B240DD4A8807",
   "changelog": [
     "Works on the new game update",
-    "ESP now binds immediately (updater found from the active list, no more minute-long heap scan)",
-    "Collector no longer stalls 0.5-3 s per snapshot: field-lookup misses are cached and polls throttled",
-    "Startup type-slot repair waits for class init instead of scanning GameAssembly for a minute",
-    "Map grid responsive, radar fixed, full-map ESP",
-    "Weapon icons no longer bob, ESP flicker fixed",
+    "ESP, skeleton, radar, map ESP and aimbot load again (fixed inherited-field lookup on UnityEngine.Transform)",
+    "Player roles restored: Civilian / Cop / Robber instead of Unknown",
+    "Collector stays fast; updater binds from the active list and startup type-slot repair no longer scans while the game initializes",
+    "Map grid responsive, full-map ESP, weapon icons stable, ESP flicker fixed",
     "FOV and skin changer stability fixes"
   ]
 }
