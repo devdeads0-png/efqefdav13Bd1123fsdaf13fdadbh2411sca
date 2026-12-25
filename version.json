@@ -1,13 +1,13 @@
 {
-  "version": 22,
-  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v22/DeaduniebiHub.exe",
-  "sha256": "4091768C35548B6664855A4994D83895A73BF7B99889967C1E7CCE68AB604104",
+  "version": 23,
+  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v23/DeaduniebiHub.exe",
+  "sha256": "1C695DE4E1C6362C851BDCBBA0CB1C8DEFBF05A428094D1173D9243ED3E91BAF",
   "changelog": [
     "Works on the December 25 2026 ROB RUN update",
-    "Safe loot, item catalog and inventory prices restored (ReadOnlyEnum / Enum wrapper mappings)",
-    "Nicknames, alive/dead and knockout state restored (primitive data _value mapping)",
-    "Aimbot can pick targets again (life/knockout validation fixed)",
-    "FOV changer resolves and writes camera lens and aiming follow even without base FOV fields",
-    "Cinemachine aiming follow, mixing camera and composite updater mappings added"
+    "FOV changer now holds the requested FOV while sprinting and in vehicles",
+    "CameraAnimationUpdater, SprintCameraShakeUpdater, CarLandingCameraShakeUpdater and car FOV targets mapped from the Dec 25 layout",
+    "Deep managed-graph scan finds camera updaters that the active-updater walk missed",
+    "Aim rotation write moved to the Dec 25 PlayerRotationInputModel layout (yaw +0x10, pitch +0x24, radians)",
+    "Safe loot, roles, ESP, skeleton, radar and skin changer retained"
   ]
 }
