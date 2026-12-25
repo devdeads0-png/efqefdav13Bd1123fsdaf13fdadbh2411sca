@@ -1,12 +1,13 @@
 {
-  "version": 21,
-  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v21/DeaduniebiHub.exe",
-  "sha256": "3448F4BA77475563DF5499E67EFB0E0EA4CC702A3CAB17F661037D8DD3F1F9E5",
+  "version": 22,
+  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v22/DeaduniebiHub.exe",
+  "sha256": "4091768C35548B6664855A4994D83895A73BF7B99889967C1E7CCE68AB604104",
   "changelog": [
     "Works on the December 25 2026 ROB RUN update",
-    "New class map and field map for the re-obfuscated build",
-    "Restores ESP, skeleton, radar, map grid, full-map ESP, weapon icons and aimbot",
-    "Roles, safe loot, skin changer, FOV and updater binding rebuilt on the new metadata",
-    "New type slots and offset pack revision 4"
+    "Safe loot, item catalog and inventory prices restored (ReadOnlyEnum / Enum wrapper mappings)",
+    "Nicknames, alive/dead and knockout state restored (primitive data _value mapping)",
+    "Aimbot can pick targets again (life/knockout validation fixed)",
+    "FOV changer resolves and writes camera lens and aiming follow even without base FOV fields",
+    "Cinemachine aiming follow, mixing camera and composite updater mappings added"
   ]
 }
