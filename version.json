@@ -1,14 +1,12 @@
 {
-  "version": 20,
-  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v20/DeaduniebiHub.exe",
-  "sha256": "6E4DA1790729809B03FE391894D0E92D2AC592A0C173152FC2032FD522D6F6A1",
+  "version": 21,
+  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v21/DeaduniebiHub.exe",
+  "sha256": "3448F4BA77475563DF5499E67EFB0E0EA4CC702A3CAB17F661037D8DD3F1F9E5",
   "changelog": [
-    "Works on the new game update",
-    "Safe loot shows container inventory items again (new InventorySlotsModel dictionary layout + item wrappers)",
-    "ESP, skeleton, radar, map ESP and aimbot load again",
-    "Player roles restored: Civilian / Cop / Robber instead of Unknown",
-    "Collector stays fast; updater binds from the active list and startup type-slot repair no longer scans while the game initializes",
-    "Map grid responsive, full-map ESP, weapon icons stable, ESP flicker fixed",
-    "FOV and skin changer stability fixes"
+    "Works on the December 25 2026 ROB RUN update",
+    "New class map and field map for the re-obfuscated build",
+    "Restores ESP, skeleton, radar, map grid, full-map ESP, weapon icons and aimbot",
+    "Roles, safe loot, skin changer, FOV and updater binding rebuilt on the new metadata",
+    "New type slots and offset pack revision 4"
   ]
 }
