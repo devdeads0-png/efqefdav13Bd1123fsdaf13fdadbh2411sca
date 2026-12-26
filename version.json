@@ -1,15 +1,12 @@
 {
-  "version": 25,
-  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v25/DeaduniebiHub.exe",
-  "sha256": "8ACAE26A8800CA6099C9D3AB2B1122B289D185025CEB44D9CAB4CABF17355A34",
+  "version": 26,
+  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v26/DeaduniebiHub.exe",
+  "sha256": "A36AADC4CCF50A2AAAFFCA4E89F76822103EAAAF133529EC4CD4A5D1B1CE339B",
   "changelog": [
-    "Works on the December 25 2026 ROB RUN update",
-    "Aimbot fix: Civilians / hub players are targeted by default again (old configs migrated once)",
-    "Aimbot fix: stale aimDirect=0 configs can no longer disable rotation writes",
-    "Aimbot fix: collision-bounds targets without a bound rig stay aimable",
-    "Aimbot fix: unknown life/knockout state no longer filters targets out",
-    "Aimbot fix: direct rotation failure falls back to the mouse/memory servo",
-    "ESP lag fix retained (collector back to fast/smooth updates)",
-    "FOV changer holds requested FOV idle, sprinting and in vehicles"
+    "World visuals: loot, cargo, vehicle, door and alarm markers now scan at 10-20 Hz and extrapolate at render rate on the high-resolution clock",
+    "Marker extrapolation fixed: unchanged republishes no longer decay velocity, age is measured from the last real position change, stopped objects ease back instead of drifting",
+    "Vehicle world poses refresh at 20 Hz and are smoothed for skins and vehicle markers",
+    "Weapon icon stays anchored to projected feet (no rig-bound bobbing)",
+    "ESP, skeleton, radar and offscreen arrows ride the existing SmoothScene extrapolation"
   ]
 }
