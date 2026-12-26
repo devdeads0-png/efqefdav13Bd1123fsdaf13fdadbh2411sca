@@ -3,9 +3,6 @@
   "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v27/DeaduniebiHub.exe",
   "sha256": "3054EEA2933301575708D0D4037EFA0CD45B3C5D11C9E5E4F1C6BD5048EF85D6",
   "changelog": [
-    "Two builds per version: with_spoofer (HWID Spoofer included) and without_spoofer (standalone cheat, spoofer sold separately)",
-    "Spoofer build carries the restyled Deaduniebi HUB spoofer UI, logo and shared KeyAuth license backend",
-    "No-spoofer build removes the HWID Spoofer category and embedded payload; reads its own version_nospoof.json update channel",
     "Works on December 25 2026 ROB RUN update: embedded rev4 plain offsets fallback keeps ESP alive without generated/runtime_offsets.ini",
     "World visuals sticky, vehicle pose refresh at 20 Hz, random 10-char loader window title every launch"
   ]
