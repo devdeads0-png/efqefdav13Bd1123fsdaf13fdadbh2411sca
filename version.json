@@ -1,9 +1,9 @@
 {
-  "version": 27,
-  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v27/DeaduniebiHub.exe",
-  "sha256": "3054EEA2933301575708D0D4037EFA0CD45B3C5D11C9E5E4F1C6BD5048EF85D6",
+  "version": 28,
+  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v28/DeaduniebiHub.exe",
+  "sha256": "0C06A4267F63A140153192646CAF20CAEAEE836A47BB0DDB95291C103BDB9AED",
   "changelog": [
-    "Works on December 25 2026 ROB RUN update: embedded rev4 plain offsets fallback keeps ESP alive without generated/runtime_offsets.ini",
-    "World visuals sticky, vehicle pose refresh at 20 Hz, random 10-char loader window title every launch"
+    "All visual text uses one normal system font at the same 13 px size with a black outline",
+    "Removed Impact display font from player names and unified loot/held-item/map/safe-loot labels"
   ]
 }
