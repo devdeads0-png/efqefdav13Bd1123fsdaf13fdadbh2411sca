@@ -1,8 +1,8 @@
 {
-  "version": 39,
-  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v39/DeaduniebiHub.exe",
-  "sha256": "313C325B1FF535939A8ECC19004C83A7AA6C96E972B58D54567D1F6529E8349A",
+  "version": 40,
+  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v40/DeaduniebiHub.exe",
+  "sha256": "B9EBAFE853A4AFB875C354DDC94F74F3EA049F5B26F0223539E5D28025E595F1",
   "changelog": [
-    "HWID fallback fixed: MachineGuid path unchanged for already-bound keys; when MachineGuid is unreadable/short the fallback is now a deterministic 32-hex SHA-256 identity instead of the 8-char volume serial that KeyAuth rejected with HWID must be 20 or more characters; error screen no longer mislabels that as a mismatch."
+    "v39 HWID fallback carried forward; DoLogin log now prints hwidLen so any short-HWID report can be traced. Forcing a fresh update so stale v37/v38 loaders are replaced."
   ]
 }
