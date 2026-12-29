@@ -1,8 +1,8 @@
 {
-  "version": 37,
-  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v37/DeaduniebiHub.exe",
-  "sha256": "1394680E33B6A3B2B399581308B1D2197226BC4DB8AC2BE2A9843C7AB154D2D1",
+  "version": 39,
+  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v39/DeaduniebiHub.exe",
+  "sha256": "313C325B1FF535939A8ECC19004C83A7AA6C96E972B58D54567D1F6529E8349A",
   "changelog": [
-    "Per-channel KeyAuth storage: normal build keeps Deaduniebi key under Software\\\\DeaduniebiHub; with-spoofer build validates RR External Spoof keys and stores them under Software\\\\DeaduniebiHubSpoof; embedded spoofer reads only the spoof-channel key so HWID reset never touches normal Deaduniebi licenses; login prompt names the expected app."
+    "HWID fallback fixed: MachineGuid path unchanged for already-bound keys; when MachineGuid is unreadable/short the fallback is now a deterministic 32-hex SHA-256 identity instead of the 8-char volume serial that KeyAuth rejected with HWID must be 20 or more characters; error screen no longer mislabels that as a mismatch."
   ]
 }
