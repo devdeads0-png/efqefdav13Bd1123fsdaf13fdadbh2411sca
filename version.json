@@ -1,8 +1,8 @@
 {
-  "version": 34,
-  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v34/DeaduniebiHub_Spoofer.exe",
-  "sha256": "AA2E77FED7D458E9EE5EBE96AD0F8DB3126D6EFBAF23BF8251E544ED9139C067",
+  "version": 35,
+  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v35/DeaduniebiHub_Spoofer.exe",
+  "sha256": "A5C9D1322A8CD775C6090407EF973CEB5873658296C54DC2DC99BA7CA818F417",
   "changelog": [
-    "Fixed aimbot: ROB RUN 2026-12-29"
+    "Fix generic wrapper/unwrap (clan, party, safe loot item list, prices); Safe loot inventory discovery for 29/12 build; Ignore same role applies to aimbot; Vehicle ESP for cars and helicopters (boxes, police highlight, range)."
   ]
 }
