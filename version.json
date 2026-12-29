@@ -1,8 +1,8 @@
 {
-  "version": 30,
-  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v30/DeaduniebiHub.exe",
-  "sha256": "73B8967A795A544A2472D8DBA90B2E78F644D344A461C55516326CB3AE9CA618",
+  "version": 34,
+  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v34/DeaduniebiHub.exe",
+  "sha256": "B38BA5084E06C764045E9E3FDDC1C28279697A7100FC173E2328922F827A8656",
   "changelog": [
-    "Rebuilt on ROB RUN 2026-12-25 offset pack (rev 4) with rev 3 compat map - fixes 1/6 type-slot repair failure"
+    "Fixed aimbot: ROB RUN 2026-12-29"
   ]
 }
