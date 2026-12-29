@@ -1,8 +1,8 @@
 {
-  "version": 35,
-  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v35/DeaduniebiHub.exe",
-  "sha256": "1D01711A9CB53148BF58DC0319691BAB2B290E1D258013BC71F5CCC68380A6D0",
+  "version": 36,
+  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v36/DeaduniebiHub.exe",
+  "sha256": "0E7D43D6A40D75F95F6FA4A3B301BDEB5DE94CB09BA662AE1E236C0624BC2141",
   "changelog": [
-    "Fix generic wrapper/unwrap (clan, party, safe loot item list, prices); Safe loot inventory discovery for 29/12 build; Ignore same role applies to aimbot; Vehicle ESP for cars and helicopters (boxes, police highlight, range)."
+    "Radar centred on MapConfigVariance.Position (fixed world minimap window); Better Player ESP body mesh honours role/party/clan/team ESP filters; FOV pins CameraAnimationUpdater cached FOV + CinemachineAimingCameraFollow aiming follow (aiming and vehicle FOV); aimbot candidate rejection counters in AIM STATE."
   ]
 }
