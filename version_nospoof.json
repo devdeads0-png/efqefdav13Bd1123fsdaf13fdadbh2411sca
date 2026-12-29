@@ -1,8 +1,8 @@
 {
-  "version": 36,
-  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v36/DeaduniebiHub.exe",
-  "sha256": "0E7D43D6A40D75F95F6FA4A3B301BDEB5DE94CB09BA662AE1E236C0624BC2141",
+  "version": 37,
+  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v37/DeaduniebiHub.exe",
+  "sha256": "1394680E33B6A3B2B399581308B1D2197226BC4DB8AC2BE2A9843C7AB154D2D1",
   "changelog": [
-    "Radar centred on MapConfigVariance.Position (fixed world minimap window); Better Player ESP body mesh honours role/party/clan/team ESP filters; FOV pins CameraAnimationUpdater cached FOV + CinemachineAimingCameraFollow aiming follow (aiming and vehicle FOV); aimbot candidate rejection counters in AIM STATE."
+    "Per-channel KeyAuth storage: normal build keeps Deaduniebi key under Software\\\\DeaduniebiHub; with-spoofer build validates RR External Spoof keys and stores them under Software\\\\DeaduniebiHubSpoof; embedded spoofer reads only the spoof-channel key so HWID reset never touches normal Deaduniebi licenses; login prompt names the expected app."
   ]
 }
