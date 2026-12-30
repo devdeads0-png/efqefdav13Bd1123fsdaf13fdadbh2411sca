@@ -1,8 +1,8 @@
 {
-  "version": 40,
-  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v40/DeaduniebiHub_Spoofer.exe",
-  "sha256": "ECEF30DE180C73FE83904CEE44AAAB4022E1D01212450DB5FE57B53F91212B62",
+  "version": 42,
+  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v42/DeaduniebiHub_Spoofer.exe",
+  "sha256": "41C7B5FB44FB3E73CBA6C458DD02E1F69BADB66A758B2CF220C9E32648AA85B1",
   "changelog": [
-    "v39 HWID fallback carried forward; DoLogin log now prints hwidLen so any short-HWID report can be traced. Forcing a fresh update so stale v37/v38 loaders are replaced."
+    "Radar log spam removed (41k lines stalled collector); FOV controller pins mapped cachedFovArmed/Aimed even when zero-uninitialised so car/aim rollback stops blinking; map grid uses derived location bounds + center/half fallback, white outline border, no fullscreen fallback grid; update gate no longer suppresses updates via stale UpdateApplied."
   ]
 }
