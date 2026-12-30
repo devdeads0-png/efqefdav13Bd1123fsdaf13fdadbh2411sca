@@ -1,8 +1,8 @@
 {
-  "version": 44,
-  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v44/DeaduniebiHub.exe",
-  "sha256": "6FCCA3D17E8DBAD6F0DE3C16CB7ECF3DC22DFCCF9786C547793E883FF284B5F1",
+  "version": 45,
+  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v45/DeaduniebiHub.exe",
+  "sha256": "52A99E1B2ACDE2A5E4DD989801627A9A97FCFC7BE761A3E6E731810C617DBFF7",
   "changelog": [
-    "RR External Spoof spoofer HWID reset fixed: real 32-char Seller Key baked into embedded spuf (HWID reset now runs after spoof). HTML UI Skins > Character now includes the full old Skin Changer: same categories (Outfits, Masks, Bags, Keychains, Hair, Heads, Beards, Hair colors, Cars, Helicopters, male/female sets), live catalogue thumbnail grid from the embedded skin atlas, Selected/Worn/Status/Live lookup panel, Reset to real item, and Load cosmetics.ini wired. Easy Sprint, car FOV / camera-turn fixes, map grid viewport anchoring and corrected map/radar mappings all included."
+    "HTML UI now restores every missing legacy module: Better Player ESP (body colour/style/opacity/intensity/gradient/role colours), full 8-style crosshair (spin/PNG/dot size), Aimbot visible/knocked/dead/sticky/lock-circle/spread/damage inputs, Combat ESP and Combat Overlay, player appearance sliders, role filters, full loot/money controls and rarity filters, full sky/fog colours, colour-filter presets/channels, Text Orbit, music controls including online search, plus the full Skin Changer. UI look, fonts, layout and animations unchanged; only missing module cards added. Fixed host window: removed black margin around the menu and native drag now moves the UI anywhere on screen (position remembered while running). Spoofer seller key fix included."
   ]
 }
