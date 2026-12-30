@@ -1,8 +1,8 @@
 {
-  "version": 42,
-  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v42/DeaduniebiHub_Spoofer.exe",
-  "sha256": "41C7B5FB44FB3E73CBA6C458DD02E1F69BADB66A758B2CF220C9E32648AA85B1",
+  "version": 43,
+  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v43/DeaduniebiHub_Spoofer.exe",
+  "sha256": "169F40E77BF7760E3F8C8C7B0DA0C037770DE18197578A134FC0A99930392229",
   "changelog": [
-    "Radar log spam removed (41k lines stalled collector); FOV controller pins mapped cachedFovArmed/Aimed even when zero-uninitialised so car/aim rollback stops blinking; map grid uses derived location bounds + center/half fallback, white outline border, no fullscreen fallback grid; update gate no longer suppresses updates via stale UpdateApplied."
+    "Exact HTML UI ported into the external (hosted in WebView2 with the live HTML/CSS/JS and bridge; quick toggles + hotkeys side panel, logo and art embedded). Added Easy Sprint toggle in Misc > Exploits: hold Shift to sprint sideways/backwards at sprint speed without the camera turning. FOV fixes: corrected CameraAnimationUpdater cached-FOV, CarCameraAccelerationEffectUpdater/ CarLandingCameraShakeUpdater FOV field mappings so the car FOV no longer blinks and the camera no longer turns; map grid now projects through MapConfigVariance.ResizeContainer viewport and corrected CameraSize/Rotation mappings so it stays locked to the map and follows zoom/pan; radar camera config mapping corrected."
   ]
 }
