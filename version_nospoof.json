@@ -1,8 +1,8 @@
 {
-  "version": 49,
-  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v49/DeaduniebiHub.exe",
-  "sha256": "B1B8614B4247719F33FB1F62F05C6751531F64B4FFA181E4811C3626976D8D00",
+  "version": 50,
+  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v50/DeaduniebiHub.exe",
+  "sha256": "6C3433292EBCF105375850A86B97D98736BFBEC5CED06A02356B993B45D21122",
   "changelog": [
-    "Spoofer v49: added Self-check report and per-adapter [MAC] diagnostics; Serials SPOOFED count now explicitly documented as not proof of kernel layers; Leak audit LEAK now fails the spoof and logs exact row; reports disk filter mapped/updated, SMBIOS live swap skipped/OK, NDIS slots/offsets/writes/raw hits/filter copies, volume in-memory, GPU topology stable, EOS absent, TPM anchor. Aim/ESP fixes: Aim Visible only now receives live geo_los AimVisibility callback; fixed geo_los source resolution via ManagedMemory metadata (_physicsSceneModel/_data) instead of stale battle+0xA8 (VIS was ready=0); party discovery reads client PartyModel metadata/fallback offsets (HashSet public/entity ids + dictionary) so Ignore party ESP works; clan tag comparison trimmed/case-insensitive and nickname wrapper read fixed. HTML UI unchanged."
+    "v50 Aim fix: geo_los Trace no longer lets the runtime layer's Unknown veto a clean static BVH ray (static geometry is authoritative, Blocked still wins); 'Visible only' no longer drops targets the LOS layers could not classify -- falls back to the game overlay visibility and only rejects confirmed blockers. Fixes aimbot only working on some players / losing and flickering its lock after v49 wired live LOS. Both channels rebuilt; HTML UI unchanged."
   ]
 }
