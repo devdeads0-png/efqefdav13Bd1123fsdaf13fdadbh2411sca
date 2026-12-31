@@ -1,8 +1,8 @@
 {
-  "version": 50,
-  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v50/DeaduniebiHub.exe",
-  "sha256": "6C3433292EBCF105375850A86B97D98736BFBEC5CED06A02356B993B45D21122",
+  "version": 51,
+  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v51/DeaduniebiHub.exe",
+  "sha256": "6038C1FD7E6A969FDD24ED8FB1D89F1CDB15A9B59F88EF4BC5F7EF9577F678D8",
   "changelog": [
-    "v50 Aim fix: geo_los Trace no longer lets the runtime layer's Unknown veto a clean static BVH ray (static geometry is authoritative, Blocked still wins); 'Visible only' no longer drops targets the LOS layers could not classify -- falls back to the game overlay visibility and only rejects confirmed blockers. Fixes aimbot only working on some players / losing and flickering its lock after v49 wired live LOS. Both channels rebuilt; HTML UI unchanged."
+    "Added UI menu visibility logging (fg/game hwnd, hideOnUnfocus). Both channels rebuilt. HTML UI unchanged."
   ]
 }
