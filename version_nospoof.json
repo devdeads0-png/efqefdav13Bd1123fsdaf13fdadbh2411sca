@@ -1,8 +1,8 @@
 {
-  "version": 51,
-  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v51/DeaduniebiHub.exe",
-  "sha256": "6038C1FD7E6A969FDD24ED8FB1D89F1CDB15A9B59F88EF4BC5F7EF9577F678D8",
+  "version": 53,
+  "url": "https://github.com/devdeads0-png/efqefdav13Bd1123fsdaf13fdadbh2411sca/releases/download/v53/DeaduniebiHub.exe",
+  "sha256": "01391193747BB6F05A4049E4B105F0A2240DF9538A1F67C2F8ACC69DEF32E1AE",
   "changelog": [
-    "Added UI menu visibility logging (fg/game hwnd, hideOnUnfocus). Both channels rebuilt. HTML UI unchanged."
+    "v53: Skin Changer now applies instantly when you equip/select an outfit (no need to die, respawn or turn criminal) - fixed the customization version bump to the real IntData value offset. Freecam fixed on the current game build: camera transform and Cinemachine brain are resolved dynamically through live classes/metadata so freecam engages again. Safe Loot item-cell overlay fixed: pooled inventory/equipment cell updaters are discovered again (the Dispose dictionary lookup was missing them), item names/rarities draw on cells even when a live price closure cannot be read. Easy Sprint verified in all directions: Shift + A/D/S get sprint side/back speed, not just forward. Both channels rebuilt (v53)."
   ]
 }
